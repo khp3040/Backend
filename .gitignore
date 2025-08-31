@@ -1,0 +1,8 @@
+#ignore all JSON files
+*.json
+
+#ignore __pycache__ folders
+__pycache__/
+
+#ignore .vscode folder
+.vscode/
